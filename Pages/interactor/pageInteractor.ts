@@ -14,4 +14,5 @@ export abstract class pageInteraction extends BasePage {
     abstract fillPage(): Promise<void>;
 
     abstract nextpage(): Promise<void>;
+    
 }
